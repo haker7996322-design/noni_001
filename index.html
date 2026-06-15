@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для Каныкей ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            /* Нежнейший лавандово-розовый пастельный фон */
+            background: linear-gradient(135deg, #f5efff 0%, #fff0f5 50%, #eef7ff 100%);
+            color: #5c4d61;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            overflow-x: hidden;
+        }
+
+        /* Главный эстетичный контейнер */
+        .wrapper {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            padding: 45px 30px;
+            border-radius: 35px;
+            width: 100%;
+            max-width: 440px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(220, 205, 230, 0.4);
+            animation: appAppear 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes appAppear {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Аватарка с мягким покачиванием */
+        .avatar-box {
+            width: 100px;
+            height: 100px;
+            background: #ffffff;
+            border-radius: 50%;
+            margin: 0 auto 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            box-shadow: 0 10px 25px rgba(230, 210, 240, 0.6);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(3deg); }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 600;
+            color: #3d2f40;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            color: #8c7694;
+            font-weight: 400;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        /* Эстетичная пастельная сетка с мемами */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            padding: 16px 10px;
+            border-radius: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 15px rgba(235, 225, 240, 0.4);
+            transition: all 0.4s ease;
+        }
+
+        /* Нежные пастельные цвета для карточек */
+        .stat-card:nth-child(1) { background-color: #fff0f0; } /* Нежно-розовый */
+        .stat-card:nth-child(2) { background-color: #f0fdf4; } /* Мятный */
+        .stat-card:nth-child(3) { background-color: #f5f3ff; } /* Лавандовый */
+        .stat-card:nth-child(4) { background-color: #f0f9ff; } /* Небесный */
+
+        .stat-card:hover {
+            transform: scale(1.04);
+            box-shadow: 0 8px 20px rgba(220, 200, 230, 0.5);
+        }
+
+        .stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #4a354f;
+            margin-bottom: 4px;
+        }
+
+        .stat-desc {
+            font-size: 11px;
+            color: #806d85;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-weight: 500;
+        }
+
+        /* Интерактивная «Магическая записка» (Залипалово №1) */
+        .magic-note {
+            background: #fffdf6;
+            border: 1px dashed #e6dbb8;
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(245, 240, 220, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .magic-note:hover {
+            transform: translateY(-2px);
+            background: #ffffff;
+            border-color: #d4c594;
+        }
+
+        .magic-note-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 14px;
+            font-style: italic;
+            color: #bfa36f;
+            margin-bottom: 8px;
+        }
+
+        .magic-note-text {
+            font-size: 13px;
+            color: #615540;
+            line-height: 1.5;
+            font-weight: 400;
+            min-height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.3s ease;
+        }
+
+        /* Скрытые мысли Каныкей (Залипалово №2) */
+        .diary-section {
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        .diary-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 16px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #4a3b4e;
+        }
+
+        .diary-card {
+            background: rgba(255, 255, 255, 0.4);
+            padding: 15px;
+            border-radius: 18px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.4s ease;
+        }
+
+        .diary-card .secret-text {
+            opacity: 0.25;
+            filter: blur(4px); /* Текст изначально размыт */
+            transition: all 0.4s ease;
+            font-size: 12.5px;
+            line-height: 1.5;
+        }
+
+        /* При наведении размытие исчезает, текст проявляется */
+        .diary-card:hover {
+            background: #ffffff;
+            box-shadow: 0 8px 20px rgba(230, 215, 240, 0.4);
+        }
+
+        .diary-card:hover .secret-text {
+            opacity: 1;
+            filter: blur(0);
+        }
+
+        .diary-hint {
+            font-size: 10px;
+            color: #b1a0b5;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        /* Подпись автора */
+        footer {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #b09cb5;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <!-- Эстетичная иконка медитации/лени -->
+        <div class="avatar-box">🧘‍♀️</div>
+        
+        <h1>Каныкей</h1>
+        <p class="tagline">Официальный спонсор суеты и главный эксперт по красивому ничегонеделанию ✨</p>
+        
+        <!-- Мем-статистика в пастельном стиле -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-num">1%</div>
+                <div class="stat-desc">Заряд телефона</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">999+</div>
+                <div class="stat-desc">Игнор в личке</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">10/10</div>
+                <div class="stat-desc">Уровень лени</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">0 км/ч</div>
+                <div class="stat-desc">Скорость ответа</div>
+            </div>
+        </div>
+
+        <!-- Залипательная интерактивная карточка -->
+        <div class="magic-note" onclick="changePrediction()">
+            <div class="magic-note-title">✦ Записка предсказаний ✦</div>
+            <div class="magic-note-text" id="prediction">Нажми на меня, чтобы узнать, что тебя ждет сегодня... 🔮</div>
+        </div>
+
+        <!-- Раздел со скрытыми мыслями (нужно наводить мышку) -->
+        <div class="diary-section">
+            <div class="diary-title">Потаенные мысли (наведи, чтобы прочесть) 👇</div>
+            
+            <div class="diary-card">
+                <span class="diary-hint">Мысль №1</span>
+                <p class="secret-text">«Зачем отвечать на сообщение прямо сейчас, если можно ответить мысленно, забыть об этом на три дня, а потом искренне удивляться, почему мне не пишут?»</p>
+            </div>
+
+            <div class="diary-card">
+                <span class="diary-hint">Мысль №2</span>
+                <p class="secret-text">«Я готова горы свернуть! Но только завтра. А сегодня я уже очень сильно устала от того, что просто проснулась в этот прекрасный мир.»</p>
+            </div>
+
+            <div class="diary-card">
+                <span class="diary-hint">Мысль №3</span>
+                <p class="secret-text">«Мой идеальный план на вечер — это лечь, включить сериал, залипнуть параллельно в телефон, ничего не понять, но остаться максимально довольной.»</p>
+            </div>
+        </div>
+        
+        <!-- Твоя подпись -->
+        <footer>Создал Эрнис</footer>
+    </div>
+
+    <!-- Маленький скрипт для переключения мемов-предсказаний -->
+    <script>
+        const predictions = [
+            "Сегодня идеальный день, чтобы проигнорировать все важные дела и просто полежать. 🛌",
+            "Звезды говорят, что кто-то срочно должен заказать тебе пиццу. Хм, кто бы это мог быть? 🍕",
+            "Твой телефон заряжен на 1%, но твоё очарование — стабильно на все 100%. ⚡",
+            "В ближайшие 2 часа ожидается внезапный прилив суеты из ничего. Будь готова! 🌪",
+            "Идеальное время, чтобы пойти поспать... даже если сейчас разгар дня. ☁️",
+            "Сегодня ты получишь важный мем, который перевернет твое понимание лени. 🗿",
+            "Осторожно! Сегодня твоя скорость ответа в чатах может упасть до рекордных -5 км/ч. 🦥",
+            "Грядёт великое событие: ты наконец-то посмотришь то видео, которое висит в сохраненках три месяца. 🎬"
+        ];
+
+        let lastIndex = -1;
+
+        function changePrediction() {
+            const textElement = document.getElementById('prediction');
+            textElement.style.opacity = 0; // Плавное исчезновение старого текста
+            
+            setTimeout(() => {
+                let randomIndex;
+                // Чтобы мемы не повторялись два раза подряд
+                do {
+                    randomIndex = Math.floor(Math.random() * predictions.length);
+                } while (randomIndex === lastIndex);
+                
+                lastIndex = randomIndex;
+                textElement.innerText = predictions[randomIndex];
+                textElement.style.opacity = 1; // Плавное появление нового текста
+            }, 300);
+        }
+    </script>
+</body>
+</html>
